@@ -4,7 +4,6 @@
 *.dll
 *.so
 *.dylib
-pet-backend
 
 # Test binary
 *.test
@@ -24,6 +23,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Config with secrets (use config.example.yaml as template)
+cmd/pet-backend/config.yaml
 
 # Environment files (keep config.yaml but ignore secrets)
 .env
